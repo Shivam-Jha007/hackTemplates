@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+<link rel="stylesheet" href="dashboard.css" />
+
+<h1>Dashboard</h1>
+<p id="userEmail"></p>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">MyApp</h2>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Reports</a>
+      <a href="#">Settings</a>
+    </nav>
+
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </aside>
+
+  <!-- Main Area -->
+  <main class="main">
+
+    <header class="topbar">
+      <span id="userEmail">User</span>
+    </header>
+
+    <section class="content">
+      <h1>Welcome</h1>
+      <p>Your app content goes here.</p>
+
+  <h1>My Items</h1>
+
+  <!-- Create Form -->
+  <div class="card">
+    <h3>Add Item</h3>
+
+    <input id="title" placeholder="Title" />
+    <textarea id="desc" placeholder="Description"></textarea>
+
+    <button onclick="addItem()">Add</button>
+  </div>
+
+  <!-- Items List -->
+  <div class="card">
+    <h3>Your Items</h3>
+    <div id="itemsList"></div>
+  </div>
+    </section>
+
+  </main>
+
+</div>
+
+
+<!-- <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script> -->
+ <!-- The above line is a cdn script used for simple supabase projects but we will use the local import instead -->
+<script type="module" src="./dashboard.js"></script>
+
+
+</body>
+</html>

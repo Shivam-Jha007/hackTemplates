@@ -1,0 +1,101 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f172a;
+}
+
+/* ===== Auth Card ===== */
+.auth-card {
+  background: #ffffff;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 380px;
+  border-radius: 18px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.25),
+    0 2px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* ===== Title ===== */
+.auth-card h2 {
+  margin-bottom: 1.8rem;
+  font-size: 1.8rem;
+  color: #0f172a;
+}
+
+/* ===== Inputs ===== */
+.auth-card input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  transition: 0.2s ease;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* ===== Buttons ===== */
+.auth-card button {
+  width: 100%;
+  padding: 0.85rem;
+  margin-top: 0.6rem;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Primary (Login) */
+.login-btn {
+  background: #6366f1;
+  color: white;
+}
+
+.login-btn:hover {
+  background: #4f46e5;
+}
+
+/* Secondary (Signup) */
+.signup-btn {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.signup-btn:hover {
+  background: #cbd5e1;
+}
+
+/* ===== Small text ===== */
+.auth-footer {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 420px) {
+  .auth-card {
+    padding: 2rem 1.5rem;
+  }
+}
