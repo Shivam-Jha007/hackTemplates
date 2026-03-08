@@ -1,2 +1,17 @@
-# Ignore environment file
+# environment variables
 .env
+.env.*
+
+# dependencies
+node_modules/
+
+# logs
+logs
+*.log
+
+# build output
+dist/
+build/
+
+# OS files
+.DS_Store
